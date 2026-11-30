@@ -7,7 +7,7 @@ libvirt_libvirtd_tls_port: 0
 libvirt_libvirtd_tcp_port: 0
 libvirt_libvirtd_listen_addr: 0.0.0.0
 libvirt_libvirtd_mdns_adv: 0
-libvirt_libvirtd_mdns_name: "Virtualization Host {{ ansible_hostname }}"
+libvirt_libvirtd_mdns_name: "Virtualization Host {{ ansible_facts.hostname }}"
 libvirt_libvirtd_unix_sock_ro_perms: '0777'
 libvirt_libvirtd_unix_sock_rw_perms: '0770'
 

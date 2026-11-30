@@ -1,9 +1,9 @@
 ---
 
 
-- include: dist_vars.yml
+- ansible.builtin.import_tasks: dist_vars.yml
 
-- include: install.yml
+- ansible.builtin.import_tasks: install.yml
 
 - name: Create libvirt.conf configuration file
   template:
